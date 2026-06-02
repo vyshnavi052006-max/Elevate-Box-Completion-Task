@@ -1,0 +1,10 @@
+.env
+node_modules/
+generated-sites/
+logs/
+*.log
+.netlify/
+.vercel/
+coverage/
+Thumbs.db
+.DS_Store
